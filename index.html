@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Week 6 Assignment - JS Interactivity</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>JavaScript Assignment</h1>
+
+  <!-- Light/Dark Mode Toggle -->
+  <button id="toggle-theme">Toggle Dark Mode</button>
+
+  <!-- Counter -->
+  <div id="counter-section">
+    <p>Counter: <span id="counter">0</span></p>
+    <button id="increase-btn">Increase</button>
+    <button id="reset-btn">Reset</button>
+  </div>
+
+  <!-- FAQ Section -->
+  <div id="faq">
+    <h2>FAQ</h2>
+    <p><a href="#" class="faq-question">Fill in your details below</a></p>
+    <p class="faq-answer hidden">This is a demo of event handling in JavaScript.</p>
+  </div>
+
+  <!-- Form -->
+  <h2>Register</h2>
+  <form id="register-form">
+    <label>Name: <input type="text" id="name"></label><br>
+    <label>Email: <input type="text" id="email"></label><br>
+    <label>Password: <input type="password" id="password"></label><br>
+    <button type="submit">Submit</button>
+  </form>
+  <p id="form-message"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
